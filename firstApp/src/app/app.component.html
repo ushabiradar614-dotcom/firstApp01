@@ -1,0 +1,260 @@
+<h1 class="bg-primary p-3 text-white text-center">
+  {{title}}
+</h1>
+<div class="container">
+  <div class="row">
+    <div class="col-12">
+  
+
+<h4 class="bg-warning p-2 text-center">Skills</h4>
+<ul class="list-group">
+  <li
+  *ngFor="let s of skills"
+   class="list-group-item">
+{{s}}
+   </li>
+   </ul>
+   <br>
+ 
+
+     <br>
+   <div class="col-12">
+<h4 class="bg-warning  p-2 text-center">Hobbies</h4>
+ <ul class="list-group">
+ <li
+  *ngFor="let h of hobbies"
+   class="list-group-item">
+ {{h}}
+   </li>
+ </ul>
+ <br>
+    </div>
+
+     <br>
+    <div class="col-12">
+<h4 class="bg-warning  p-2 text-center"> menuItems</h4>
+ <ul class="list-group">
+ <li
+  *ngFor="let m of menuItems"
+   class="list-group-item">
+ {{m}}
+   </li>
+ </ul>
+ <br>
+    </div>
+ 
+     <br>
+     <div class="col-12">
+<h4 class="bg-warning  p-2 text-center"> fruits</h4>
+ <ul class="list-group">
+ <li
+  *ngFor="let f of fruits"
+   class="list-group-item">
+ {{f}}
+   </li>
+ </ul>
+ <br>
+    </div>
+    
+     <br>
+    <div class="col-12">
+<h4 class="bg-warning  p-2 text-center"> Course</h4>
+ <ul class="list-group">
+ <li
+  *ngFor="let c of Course"
+   class="list-group-item">
+ {{c}}
+   </li>
+ </ul>
+ <br>
+ </div>
+
+  <br>
+    <div class="col-12">
+<h4 class="bg-warning  p-2 text-center"> Cities</h4>
+ <ul class="list-group">
+ <li
+  *ngFor="let c of Cities"
+   class="list-group-item">
+ {{c}}
+   </li>
+ </ul>
+ <br>
+ </div>
+ 
+  <br>
+    <div class="col-12">
+<h4 class="bg-warning  p-2 text-center"> Tools</h4>
+ <ul class="list-group">
+ <li
+  *ngFor="let t of Tools"
+   class="list-group-item">
+ {{t}}
+   </li>
+ </ul>
+ </div>
+  </div>
+  </div>
+  
+<br>
+<h2 class="text-center bg-warning">Student Table</h2>
+<table class="col-12"border="1" cellPadding="10" >
+<thead>
+  <tr>
+    <th>Sr No</th>
+    <th>First Name</th>
+    <th>Last Name</th>
+    <th>Email</th>
+    <th>Contact</th>
+    <th>Edit</th>
+    <th>Remove</th>
+  </tr>
+</thead>
+  <tbody>
+
+      <tr *ngFor="let std of stdArr; let i = index">
+
+        <td>{{i + 1}}</td>
+        <td>{{std.fname}}</td>
+        <td>{{std.lname}}</td>
+        <td>{{std.email}}</td>
+        <td>{{std.contact}}</td>
+        <td>
+          <!-- <button class="btn btn-sm btn-outline-primary">Edit</button> -->
+            <!-- <button mat-raised-button color="primary">edit</button> -->
+              <!-- <button mat-mini-fab color="primary" ></button> -->
+         <button mat-mini-fab color="primary" >
+          <mat-icon>edit_square</mat-icon>
+        </button>
+        </td>
+        <td>
+          <!-- <button class="btn btn-sm btn-outline-danger">delete</button> -->
+           <!-- <button mat-raised-button color="warn">remove</button> -->
+             <button mat-mini-fab color="warn">
+              <mat-icon>delete</mat-icon>
+        </button>
+        </td>
+      </tr>
+    </tbody>
+    </table>
+    
+<br>
+    
+<h2 class="text-center bg-warning">Employee Table</h2>
+<table border="1" cellPadding="10"  class="col-12">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Department</th>
+      <th>Salary</th>
+       <th>Edit</th>
+        <th>Remove</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let emp of employee">
+      <td>{{ emp.id }}</td>
+      <td>{{ emp.name }}</td>
+      <td>{{ emp.department }}</td>
+      <td>{{ emp.salary }}</td>
+      
+     <td>
+          <!-- <button class="btn btn-sm btn-outline-primary">Edit</button> -->
+            <!-- <button mat-raised-button color="primary">edit</button> -->
+              <!-- <button mat-mini-fab color="primary" ></button> -->
+         <button mat-mini-fab color="primary" >
+          <mat-icon>edit_square</mat-icon>
+        </button>
+        </td>
+        <td>
+          <!-- <button class="btn btn-sm btn-outline-danger">delete</button> -->
+           <!-- <button mat-raised-button color="warn">remove</button> -->
+             <button mat-mini-fab color="warn">
+              <mat-icon>delete</mat-icon>
+        </button>
+        </td>
+      </tr>
+  </tbody>
+</table>
+     
+<br>
+<!--     
+<h2 class="text-center bg-warning">Product Details</h2>
+<table border="1" cellPadding="10"  class="col-12 text center">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Category</th>
+      <th>Price</th>
+       <th>Edit</th>
+        <th>Remove</th>
+    </tr>
+  </thead>
+
+  <tbody>
+   <tr *ngFor="let product of products">
+  <td>{{ product.id }}</td>
+  <td>{{ product.name }}</td>
+  <td>{{ product.category }}</td>
+  <td>{{ product.price }}</td>
+
+
+     <td>
+          <button class="btn btn-sm btn-outline-primary">Edit</button>
+            <button mat-raised-button color="primary">edit</button>
+              <button mat-mini-fab color="primary" ></button>
+         <button mat-mini-fab color="primary" >
+          <mat-icon>edit_square</mat-icon>
+        </button>
+        </td>
+
+        <td>
+          /< button class="btn btn-sm btn-outline-danger">delete</button>
+          <button mat-raised-button color="warn">remove</button>
+             <button mat-mini-fab color="warn">
+              <mat-icon>delete</mat-icon>
+        </button>
+        </td>
+      </tr>
+  </tbody>
+</table> -->
+<h2 class="text-center bg-warning p-2">Product Details</h2>
+
+<table border="1" cellpadding="10" class="col-12 text-center">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Category</th>
+      <th>Price</th>
+      <th>Edit</th>
+      <th>Remove</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let prod of prodArr">
+      <td>{{ prod.id }}</td>
+      <td>{{ prod.name }}</td>
+      <td>{{ prod.category }}</td>
+      <td>{{ prod.price }}</td>
+
+      <td>
+        <button mat-mini-fab color="primary">
+          <mat-icon>edit</mat-icon>
+        </button>
+      </td>
+
+      <td>
+        <button mat-mini-fab color="warn">
+          <mat-icon>delete</mat-icon>
+        </button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+ 
